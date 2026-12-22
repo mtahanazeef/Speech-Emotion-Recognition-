@@ -1,0 +1,5 @@
+Caller Audio Clip (.wav),Emotion Class Probabilities,Call Center Triage Assessment,timestamp
+,"{""label"": null, ""confidences"": null}",Please upload or record a .wav audio clip.,2026-12-18 07:15:05.119904
+.gradio\flagged\Caller Audio Clip (.wav)\574be0d6a801480b9f79\audio.wav,"{""label"": ""Angry"", ""confidences"": [{""label"": ""Angry"", ""confidence"": 0.5515269637107849}, {""label"": ""Happy"", ""confidence"": 0.24891307950019836}, {""label"": ""Disgust"", ""confidence"": 0.11239024251699448}, {""label"": ""Fearful"", ""confidence"": 0.0513053722679615}, {""label"": ""Sad"", ""confidence"": 0.029507828876376152}, {""label"": ""Surprised"", ""confidence"": 0.002964978339150548}, {""label"": ""Calm"", ""confidence"": 0.00207712990231812}, {""label"": ""Neutral"", ""confidence"": 0.0013143253745511174}]}","Detected Emotion: Angry (55.2%)
+Call-Center Urgency Index: 61.8%
+Triage Routing Decision: HIGH PRIORITY — Escalate Immediately to Senior Supervisor",2026-12-18 14:17:13.888195
